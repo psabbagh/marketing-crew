@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "note": "Our own scorecard for a free guide (or checklist, template, tool) given for an email. Each criterion scores 0, 1 or 2; a 2 needs evidence from the business file, the page or the owner's words.",
+ "criteria": [
+  {"id": "one-problem", "name": "One narrow problem",
+   "two": "Solves one specific problem the buyer already knows they have, named in their words.",
+   "zero": "A broad topic (\"Marketing 101\", \"everything about X\")."},
+  {"id": "quick-win", "name": "A result in one sitting",
+   "two": "The reader gets a result they can use within about 15 minutes of opening it.",
+   "zero": "Takes hours to read, or gives only background with nothing to do."},
+  {"id": "leads-to-offer", "name": "Leads to the paid offer",
+   "two": "Solving this problem makes the paid offer the obvious next step; the guide says what that step is.",
+   "zero": "Unrelated to what the business sells, or attracts people who will never buy."},
+  {"id": "right-buyer", "name": "Attracts the buyer",
+   "two": "Only the business's buyers would want it; the title would put off people who are not.",
+   "zero": "Anyone would want it (a generic giveaway), so the list fills with people who never buy."},
+  {"id": "shows-the-skill", "name": "Shows what the business can do",
+   "two": "Doing the steps proves the business knows its craft, so trust grows.",
+   "zero": "Could have been written by anyone; nothing of the business in it."},
+  {"id": "promise-kept", "name": "Keeps its promise",
+   "two": "Everything the title and the opt-in page promise is inside.",
+   "zero": "The title promises more than the contents give."},
+  {"id": "cheap-to-make", "name": "Cheap to make and keep current",
+   "two": "Can be made from what the business already knows in days, and updated easily.",
+   "zero": "Weeks of work, or out of date in a month."}
+ ],
+ "formats": ["checklist", "template", "short guide", "swipe file", "calculator or tool", "mini course by email",
+             "case study", "cheat sheet", "prompt pack", "video walkthrough", "quiz with results"]
+}

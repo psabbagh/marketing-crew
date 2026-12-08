@@ -1,0 +1,776 @@
+{
+ "version": 1,
+ "note": "Our own summaries of well-known findings in buyer psychology and behavioural economics. 'signals' are words that suggest a page already uses the principle; a match is a hint to check, not proof.",
+ "principles": [
+  {
+   "id": "anchoring",
+   "name": "Price anchoring",
+   "group": "price",
+   "what": "The first number a buyer sees becomes the yardstick for every number after it.",
+   "use": "Show a higher reference before your price: what the problem costs them, what a done-for-you option or a competitor charges, or the full value of the bundle. Then show your price.",
+   "signals": [
+    "worth",
+    "value of",
+    "valued at",
+    "normally",
+    "regularly",
+    "compare at",
+    "was ",
+    "instead of",
+    "costs you"
+   ]
+  },
+  {
+   "id": "decoy-effect",
+   "name": "Decoy option",
+   "group": "price",
+   "what": "Adding a clearly worse option makes the option next to it look like the obvious pick.",
+   "use": "Offer three plans where one is priced close to your target plan but gives much less, so the target looks like the deal.",
+   "signals": [
+    "most popular",
+    "best value",
+    "recommended"
+   ]
+  },
+  {
+   "id": "charm-pricing",
+   "name": "Charm pricing",
+   "group": "price",
+   "what": "Prices ending just below a round number feel noticeably cheaper than they are.",
+   "use": "Use 97 or 49 instead of 100 or 50 on offers sold on price; keep round numbers for premium offers sold on quality.",
+   "signals": [
+    ".99",
+    ".97",
+    "97",
+    "47",
+    "49"
+   ]
+  },
+  {
+   "id": "round-pricing",
+   "name": "Round prices for premium",
+   "group": "price",
+   "what": "Round numbers feel complete and confident and are processed by feel rather than by calculation.",
+   "use": "Price high-end services at round figures (2,000 not 1,997) so the price reads as a statement of quality.",
+   "signals": [
+    ",000",
+    "00 "
+   ]
+  },
+  {
+   "id": "price-per-day",
+   "name": "Small-unit reframing",
+   "group": "price",
+   "what": "The same price feels smaller when broken into the smallest natural unit.",
+   "use": "Next to the total, show the price per day, per week, per session or per use, and compare it to something trivial they already buy.",
+   "signals": [
+    "per day",
+    "a day",
+    "per week",
+    "a week",
+    "less than a coffee",
+    "per month",
+    "/mo"
+   ]
+  },
+  {
+   "id": "pain-of-paying",
+   "name": "Pain of paying",
+   "group": "price",
+   "what": "Paying hurts; the more visible and frequent the payment, the more it hurts.",
+   "use": "Reduce the moments they feel the price: one payment for everything, payment plans for big tickets, and no fees revealed late.",
+   "signals": [
+    "payment plan",
+    "pay in",
+    "installments",
+    "no hidden",
+    "one payment"
+   ]
+  },
+  {
+   "id": "mental-accounting",
+   "name": "Mental accounting",
+   "group": "price",
+   "what": "People put money in mental buckets and spend more easily from some than others.",
+   "use": "Frame the price as coming from a bucket they already spend from: training budget, marketing spend, a tool they will cancel.",
+   "signals": [
+    "budget",
+    "pays for itself",
+    "instead of hiring",
+    "replace"
+   ]
+  },
+  {
+   "id": "bundling",
+   "name": "Bundling",
+   "group": "price",
+   "what": "A bundle hides the price of each part and makes the whole feel generous.",
+   "use": "Group what you give into a named package and list each part with its own value, rather than selling items one by one.",
+   "signals": [
+    "bundle",
+    "everything you get",
+    "included",
+    "includes",
+    "package"
+   ]
+  },
+  {
+   "id": "zero-price",
+   "name": "The pull of free",
+   "group": "price",
+   "what": "Free is not just a low price: it removes all perceived risk and draws a far bigger response than a cheap price.",
+   "use": "Offer a genuinely free first step (a trial, a sample, an audit, a first lesson) and say the word free plainly.",
+   "signals": [
+    "free",
+    "no cost",
+    "on us",
+    "complimentary"
+   ]
+  },
+  {
+   "id": "center-stage",
+   "name": "Middle option pull",
+   "group": "price",
+   "what": "Among three options, people drift toward the middle one as the safe choice.",
+   "use": "Put the plan you most want to sell in the middle and highlight it.",
+   "signals": [
+    "most popular",
+    "recommended"
+   ]
+  },
+  {
+   "id": "loss-aversion",
+   "name": "Loss aversion",
+   "group": "loss",
+   "what": "Losing something hurts about twice as much as gaining the same thing feels good.",
+   "use": "Say what they keep losing every week they wait (money, hours, customers) next to what they gain, in their numbers.",
+   "signals": [
+    "losing",
+    "lose",
+    "miss out",
+    "wasting",
+    "costing you",
+    "leaving money",
+    "don't miss"
+   ]
+  },
+  {
+   "id": "endowment-effect",
+   "name": "Ownership effect",
+   "group": "loss",
+   "what": "Once people feel something is theirs, they value it more and hate to give it up.",
+   "use": "Let them hold it before they pay: a trial with their own data, a personalised plan, 'your dashboard', 'your seat'.",
+   "signals": [
+    "your account",
+    "your plan",
+    "yours",
+    "keep it",
+    "your seat"
+   ]
+  },
+  {
+   "id": "risk-reversal",
+   "name": "Risk reversal",
+   "group": "loss",
+   "what": "Buyers hold back when they carry the risk; moving the risk to the seller unlocks the decision.",
+   "use": "State a guarantee, a free trial, cancel-anytime or pay-after-results in plain words, close to the button.",
+   "signals": [
+    "guarantee",
+    "refund",
+    "money back",
+    "cancel anytime",
+    "risk-free",
+    "no risk",
+    "try it free"
+   ]
+  },
+  {
+   "id": "status-quo-bias",
+   "name": "Status quo bias",
+   "group": "loss",
+   "what": "Doing nothing feels safe even when it is the costly choice.",
+   "use": "Make the cost of staying put concrete, and make switching feel like a small step (we move your data, it takes 10 minutes).",
+   "signals": [
+    "switch",
+    "we'll move",
+    "migrate",
+    "in minutes",
+    "set up for you"
+   ]
+  },
+  {
+   "id": "zero-risk-bias",
+   "name": "Zero-risk preference",
+   "group": "loss",
+   "what": "People prefer removing one risk completely over reducing several risks a lot.",
+   "use": "Remove one fear entirely and say so ('you never pay if we don't deliver') rather than softening many.",
+   "signals": [
+    "never pay",
+    "100%",
+    "completely",
+    "zero risk"
+   ]
+  },
+  {
+   "id": "regret-aversion",
+   "name": "Regret aversion",
+   "group": "loss",
+   "what": "People avoid choices they imagine regretting, and imagine regretting inaction too.",
+   "use": "Help them picture the regret of not acting (next year, same problem) and show that the choice can be undone.",
+   "signals": [
+    "regret",
+    "a year from now",
+    "still",
+    "wish i had"
+   ]
+  },
+  {
+   "id": "negativity-bias",
+   "name": "Negativity bias",
+   "group": "loss",
+   "what": "Bad outcomes grab more attention than equal good ones.",
+   "use": "Open with the specific problem or mistake they are making before the promise; name the frustration in their words.",
+   "signals": [
+    "mistake",
+    "problem",
+    "frustrat",
+    "tired of",
+    "stop ",
+    "struggle"
+   ]
+  },
+  {
+   "id": "social-proof",
+   "name": "Social proof",
+   "group": "social",
+   "what": "When unsure, people do what others like them are doing.",
+   "use": "Show how many people use it, real testimonials with names and photos, and logos, near the claim they support.",
+   "signals": [
+    "customers",
+    "users",
+    "join",
+    "trusted by",
+    "reviews",
+    "testimonials",
+    "people"
+   ]
+  },
+  {
+   "id": "similarity",
+   "name": "People like me",
+   "group": "social",
+   "what": "Proof counts most when it comes from someone similar to the buyer.",
+   "use": "Pick testimonials from people with the buyer's job, size and starting point, and label them ('a solo coach with 2 clients').",
+   "signals": [
+    "like you",
+    "just like",
+    "same as you",
+    "i was"
+   ]
+  },
+  {
+   "id": "authority",
+   "name": "Authority",
+   "group": "social",
+   "what": "People defer to credible experts and recognised institutions.",
+   "use": "Show real credentials, press, certifications or results that prove expertise, briefly and near the top.",
+   "signals": [
+    "expert",
+    "certified",
+    "featured in",
+    "as seen",
+    "years of experience",
+    "phd",
+    "doctor"
+   ]
+  },
+  {
+   "id": "liking",
+   "name": "Liking",
+   "group": "social",
+   "what": "People buy more from those they like: similar, warm, open about themselves.",
+   "use": "Show the person behind the offer with a face, a short personal story and a human tone.",
+   "signals": [
+    "i'm",
+    "my story",
+    "hi,",
+    "about me"
+   ]
+  },
+  {
+   "id": "reciprocity",
+   "name": "Reciprocity",
+   "group": "social",
+   "what": "After receiving something, people feel a pull to give back.",
+   "use": "Give something useful first, with no strings (a guide, a tool, a real tip), before asking for the sale.",
+   "signals": [
+    "free guide",
+    "download",
+    "gift",
+    "bonus",
+    "for you"
+   ]
+  },
+  {
+   "id": "commitment",
+   "name": "Commitment and consistency",
+   "group": "social",
+   "what": "Once people take a small stand, they act to stay consistent with it.",
+   "use": "Ask for a small yes first (a quiz, a question, a free step), then point the offer at what they already said.",
+   "signals": [
+    "quiz",
+    "answer",
+    "take the",
+    "start with"
+   ]
+  },
+  {
+   "id": "foot-in-the-door",
+   "name": "Small first step",
+   "group": "social",
+   "what": "A small first request makes a larger one later more likely.",
+   "use": "Make the first action tiny (enter an email, book 15 minutes) instead of the full purchase.",
+   "signals": [
+    "15 minutes",
+    "free call",
+    "just enter",
+    "first step",
+    "start free"
+   ]
+  },
+  {
+   "id": "unity",
+   "name": "Shared identity",
+   "group": "social",
+   "what": "People favour those they see as part of their own group.",
+   "use": "Name the group (we, fellow founders, other parents) and speak as a member, not a vendor.",
+   "signals": [
+    "we ",
+    "fellow",
+    "community",
+    "members",
+    "our "
+   ]
+  },
+  {
+   "id": "bandwagon",
+   "name": "Momentum",
+   "group": "social",
+   "what": "A growing trend feels safer and more appealing to join.",
+   "use": "Show growth and recency ('312 joined this month'), not only totals.",
+   "signals": [
+    "this month",
+    "this week",
+    "growing",
+    "joined",
+    "so far"
+   ]
+  },
+  {
+   "id": "scarcity",
+   "name": "Scarcity",
+   "group": "scarcity",
+   "what": "Things in short supply feel more valuable.",
+   "use": "State a real limit and why it exists (spots, stock, your time). Never invent one.",
+   "signals": [
+    "only",
+    "spots",
+    "limited",
+    "left",
+    "seats",
+    "few"
+   ]
+  },
+  {
+   "id": "urgency",
+   "name": "Deadline urgency",
+   "group": "scarcity",
+   "what": "A real deadline turns 'later' into 'now'.",
+   "use": "Put a true end date or a price rise on the offer, with the date written out.",
+   "signals": [
+    "ends",
+    "deadline",
+    "until",
+    "last chance",
+    "today only",
+    "expires",
+    "closes"
+   ]
+  },
+  {
+   "id": "exclusivity",
+   "name": "Exclusivity",
+   "group": "scarcity",
+   "what": "Being chosen or let in feels more valuable than being sold to.",
+   "use": "Use an application, a waitlist or a members-only offer when it is true.",
+   "signals": [
+    "apply",
+    "application",
+    "waitlist",
+    "invite",
+    "members only",
+    "exclusive"
+   ]
+  },
+  {
+   "id": "present-bias",
+   "name": "Instant reward",
+   "group": "scarcity",
+   "what": "People overweight what they get now against what they get later.",
+   "use": "Lead with the first quick win they get today, then the long-term result.",
+   "signals": [
+    "today",
+    "instantly",
+    "immediately",
+    "right away",
+    "in minutes",
+    "first week"
+   ]
+  },
+  {
+   "id": "cognitive-fluency",
+   "name": "Easy to read",
+   "group": "attention",
+   "what": "What is easy to read feels truer and more trustworthy.",
+   "use": "Short sentences, plain words, one idea per line, readable font and contrast.",
+   "signals": []
+  },
+  {
+   "id": "isolation-effect",
+   "name": "Stand-out effect",
+   "group": "attention",
+   "what": "The one item that looks different is the one remembered.",
+   "use": "Make the main button and the key promise visually distinct from everything else; one per screen.",
+   "signals": []
+  },
+  {
+   "id": "serial-position",
+   "name": "First and last",
+   "group": "attention",
+   "what": "People remember what comes first and last best.",
+   "use": "Put the strongest benefit first and the call to action and guarantee last.",
+   "signals": []
+  },
+  {
+   "id": "picture-superiority",
+   "name": "Pictures over words",
+   "group": "attention",
+   "what": "Images are remembered far better than text.",
+   "use": "Show the product, the result, or the person instead of describing them.",
+   "signals": [
+    "screenshot",
+    "see it",
+    "watch"
+   ]
+  },
+  {
+   "id": "curiosity-gap",
+   "name": "Curiosity gap",
+   "group": "attention",
+   "what": "A gap between what people know and want to know makes them keep reading.",
+   "use": "Open with a specific question or a surprising fact the page answers further down.",
+   "signals": [
+    "why ",
+    "how ",
+    "secret",
+    "the one",
+    "what most"
+   ]
+  },
+  {
+   "id": "contrast-effect",
+   "name": "Before and after",
+   "group": "attention",
+   "what": "Things are judged by comparison with what sits next to them.",
+   "use": "Show the before and after side by side, or the old way next to your way.",
+   "signals": [
+    "before",
+    "after",
+    "old way",
+    "instead"
+   ]
+  },
+  {
+   "id": "concreteness",
+   "name": "Concrete over abstract",
+   "group": "attention",
+   "what": "Concrete, specific words are understood and believed faster than abstract ones.",
+   "use": "Replace 'grow your business' with the exact result: '10 booked calls a week'.",
+   "signals": []
+  },
+  {
+   "id": "specificity",
+   "name": "Precise numbers",
+   "group": "attention",
+   "what": "Precise figures sound measured; round ones sound made up.",
+   "use": "Use the real number (93 clients, 4.8 stars from 212 reviews) rather than 'about 100'.",
+   "signals": []
+  },
+  {
+   "id": "chunking",
+   "name": "Chunking",
+   "group": "attention",
+   "what": "People handle information in small groups much better than in long lists.",
+   "use": "Split features into 3 to 5 groups with headings; turn paragraphs into short scannable blocks.",
+   "signals": []
+  },
+  {
+   "id": "choice-overload",
+   "name": "Too many options",
+   "group": "choice",
+   "what": "Too many choices delay the decision or stop it altogether.",
+   "use": "Offer at most three plans and one clear next step per page.",
+   "signals": []
+  },
+  {
+   "id": "default-effect",
+   "name": "Defaults",
+   "group": "choice",
+   "what": "Most people stick with the pre-selected option.",
+   "use": "Pre-select the plan, billing period or add-on you recommend, honestly and visibly.",
+   "signals": [
+    "selected",
+    "default"
+   ]
+  },
+  {
+   "id": "attribute-framing",
+   "name": "Framing",
+   "group": "choice",
+   "what": "The same fact feels different depending on how it is put.",
+   "use": "State results in the frame that feels best and stays true: '9 of 10 stay' rather than '10% cancel'.",
+   "signals": [
+    "out of",
+    "of 10",
+    "% of"
+   ]
+  },
+  {
+   "id": "friction",
+   "name": "Remove friction",
+   "group": "choice",
+   "what": "Every extra field, click or doubt drops a share of buyers.",
+   "use": "Cut form fields, steps and surprises; say how long it takes and what happens next.",
+   "signals": [
+    "takes 2 minutes",
+    "in 60 seconds",
+    "no credit card",
+    "one click"
+   ]
+  },
+  {
+   "id": "goal-gradient",
+   "name": "Goal gradient",
+   "group": "choice",
+   "what": "People speed up as they get closer to a goal.",
+   "use": "Show progress toward the result (step 2 of 3, 80% done) in sign-up and onboarding.",
+   "signals": [
+    "step 1",
+    "step 2",
+    "of 3",
+    "almost there"
+   ]
+  },
+  {
+   "id": "endowed-progress",
+   "name": "Head start",
+   "group": "choice",
+   "what": "People who feel they have already started are more likely to finish.",
+   "use": "Give them a head start: a first step already done, pre-filled answers, a bonus credit.",
+   "signals": [
+    "already",
+    "head start",
+    "pre-filled",
+    "completed"
+   ]
+  },
+  {
+   "id": "zeigarnik",
+   "name": "Open loops",
+   "group": "choice",
+   "what": "Unfinished things stay on the mind more than finished ones.",
+   "use": "Open a question or show an unfinished result that your offer completes.",
+   "signals": [
+    "part 1",
+    "to be continued",
+    "next"
+   ]
+  },
+  {
+   "id": "peak-end",
+   "name": "Peak and end",
+   "group": "choice",
+   "what": "Experiences are judged by their best moment and their ending.",
+   "use": "Design a high point in the first use and a strong last step (a welcome gift, a thank-you, a result).",
+   "signals": [
+    "welcome",
+    "thank you"
+   ]
+  },
+  {
+   "id": "reason-why",
+   "name": "Give a reason",
+   "group": "choice",
+   "what": "Requests with a reason, even a simple one, get far more yeses.",
+   "use": "Give the reason behind each ask and each claim: why the price, why the deadline, why now.",
+   "signals": [
+    "because",
+    "that's why",
+    "so that",
+    "here's why"
+   ]
+  },
+  {
+   "id": "identity",
+   "name": "Identity",
+   "group": "motivation",
+   "what": "People buy what fits who they are or want to be.",
+   "use": "Describe the buyer as the person they aspire to be ('for coaches who want to stop trading hours').",
+   "signals": [
+    "for people who",
+    "for founders",
+    "for coaches",
+    "if you're",
+    "who want"
+   ]
+  },
+  {
+   "id": "future-self",
+   "name": "Future self",
+   "group": "motivation",
+   "what": "A vivid picture of their future life makes a long-term result feel real.",
+   "use": "Paint a specific scene of their life after the result, with times, places and feelings.",
+   "signals": [
+    "imagine",
+    "picture",
+    "in 90 days",
+    "six months from now"
+   ]
+  },
+  {
+   "id": "autonomy",
+   "name": "Freedom to choose",
+   "group": "motivation",
+   "what": "People resist pressure and say yes more when reminded the choice is theirs.",
+   "use": "Remove pushy lines, and say plainly they are free to decide or leave.",
+   "signals": [
+    "no pressure",
+    "your choice",
+    "you decide",
+    "up to you"
+   ]
+  },
+  {
+   "id": "self-reference",
+   "name": "Speak to 'you'",
+   "group": "motivation",
+   "what": "Information tied to oneself is noticed and remembered more.",
+   "use": "Write in second person about their situation, and personalise with their inputs where possible.",
+   "signals": [
+    "you",
+    "your"
+   ]
+  },
+  {
+   "id": "ikea-effect",
+   "name": "Effort raises value",
+   "group": "motivation",
+   "what": "People value what they helped build.",
+   "use": "Let them customise or co-create (pick modules, set goals) before buying.",
+   "signals": [
+    "build your",
+    "customize",
+    "choose your",
+    "your own"
+   ]
+  },
+  {
+   "id": "labor-illusion",
+   "name": "Show the work",
+   "group": "motivation",
+   "what": "Visible effort makes a result feel more valuable.",
+   "use": "Show what goes into it: hours, steps, research, the team behind it.",
+   "signals": [
+    "hours of",
+    "we researched",
+    "behind the scenes",
+    "hand-picked",
+    "tested"
+   ]
+  },
+  {
+   "id": "novelty",
+   "name": "Novelty",
+   "group": "motivation",
+   "what": "New things grab attention and promise a different result.",
+   "use": "Name what is genuinely new about your method compared with what they tried.",
+   "signals": [
+    "new",
+    "first",
+    "introducing",
+    "never before"
+   ]
+  },
+  {
+   "id": "halo-effect",
+   "name": "Halo effect",
+   "group": "trust",
+   "what": "One strong positive trait colours the judgment of everything else.",
+   "use": "Lead with your most impressive true fact (a known client, a big result) so it lifts the rest.",
+   "signals": [
+    "worked with",
+    "clients include",
+    "as used by"
+   ]
+  },
+  {
+   "id": "mere-exposure",
+   "name": "Familiarity",
+   "group": "trust",
+   "what": "People grow to like what they see repeatedly.",
+   "use": "Repeat the core promise and name consistently; retarget and follow up instead of one shot.",
+   "signals": []
+  },
+  {
+   "id": "pratfall-effect",
+   "name": "Honest flaws",
+   "group": "trust",
+   "what": "Admitting a small weakness makes the strengths more believable.",
+   "use": "Say who it is not for, or one honest limit, near the claims.",
+   "signals": [
+    "not for",
+    "isn't for",
+    "honest",
+    "downside",
+    "we're not"
+   ]
+  },
+  {
+   "id": "storytelling",
+   "name": "Story",
+   "group": "trust",
+   "what": "Stories are followed and remembered far better than lists of facts.",
+   "use": "Tell one short customer or founder story with a struggle, a turning point and a result.",
+   "signals": [
+    "story",
+    "when i",
+    "she was",
+    "he was",
+    "used to"
+   ]
+  },
+  {
+   "id": "transparency",
+   "name": "Transparency",
+   "group": "trust",
+   "what": "Clear, upfront information lowers suspicion.",
+   "use": "Show the price, what is included and what happens after purchase without making them dig.",
+   "signals": [
+    "what happens next",
+    "no hidden",
+    "upfront",
+    "exactly what"
+   ]
+  }
+ ]
+}

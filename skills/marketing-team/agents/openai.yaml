@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marketing Team"
+  short_description: "Say what your business needs; it picks the skill"
+  default_prompt: "Use $marketing-team: I need more traffic to my website."

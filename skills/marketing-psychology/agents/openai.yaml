@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marketing Psychology"
+  short_description: "Mark up an offer or landing page with 60 buyer-psychology rules"
+  default_prompt: "Use $marketing-psychology on my landing page and give me the rewrites, most important first: <link>"

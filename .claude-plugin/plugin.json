@@ -1,0 +1,23 @@
+{
+  "name": "marketing-crew",
+  "version": "1.0.0",
+  "description": "A free Claude skill pack of 10 marketing skills behind one front door. Say what your business needs in plain words, like \"I need more traffic to my website\", and it picks the skill: a page check, buyer psychology, competitor prices, your price, a better offer, a 90-day marketing plan, a Marketing Council where simulated Hormozi, Godin and Ogilvy seats argue, AI answers, lead magnets and a welcome email sequence. One business file for all of them. No API keys.",
+  "author": {
+    "name": "psabbagh",
+    "url": "https://github.com/psabbagh"
+  },
+  "homepage": "https://github.com/psabbagh/marketing-crew",
+  "repository": "https://github.com/psabbagh/marketing-crew",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "marketing-plan",
+    "landing-page",
+    "pricing",
+    "competitors",
+    "lead-magnet",
+    "email-marketing",
+    "small-business",
+    "skills"
+  ]
+}

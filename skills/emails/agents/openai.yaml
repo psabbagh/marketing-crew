@@ -1,0 +1,4 @@
+interface:
+  display_name: "Emails"
+  short_description: "Welcome and follow-up email sequences, checked"
+  default_prompt: "Use $emails to write the welcome sequence for people who download my free guide."

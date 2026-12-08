@@ -1,0 +1,7 @@
+interface:
+  display_name: "Marketing Council"
+  short_description: "Legendary marketers' playbooks argue about your business"
+  default_prompt: "Use $marketing-council: should I put my next three months into Instagram or SEO?"
+
+policy:
+  allow_implicit_invocation: false

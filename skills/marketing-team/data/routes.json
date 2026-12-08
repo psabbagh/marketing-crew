@@ -1,0 +1,355 @@
+{
+ "version": 1,
+ "note": "Which skill answers which plain request. 'phrases' are matched as the start of words, case ignored; a phrase of two or more words counts 3, one word counts 1, and a phrase starting with ! counts 4 however long it is. 'examples' are requests that must route to the skill (tests check them). 'needs' are the business-file fields the skill asks for when they are missing.",
+ "skills": [
+  {
+   "name": "marketing-psychology",
+   "does": "Finds why a page does not turn visitors into buyers or signups and what to change first (the message, the button, the form, the proof, the order of the page), then rewrites its words line by line with 60 principles of buyer psychology.",
+   "phrases": [
+    "convert",
+    "conversion",
+    "landing page",
+    "sales page",
+    "home page",
+    "homepage",
+    "website isn't",
+    "website doesn't",
+    "site isn't",
+    "site doesn't",
+    "nobody buys",
+    "no one buys",
+    "no signups",
+    "no sign ups",
+    "bounce",
+    "form field",
+    "signup form",
+    "sign up form",
+    "what to change first",
+    "page check",
+    "audit my page",
+    "audit my site",
+    "review my site",
+    "review my website",
+    "review my page",
+    "visitors leave",
+    "visitors but",
+    "persuasi",
+    "psychology",
+    "copy",
+    "rewrite",
+    "punch up",
+    "headline",
+    "wording",
+    "anchoring",
+    "loss aversion",
+    "social proof",
+    "scarcity",
+    "more persuasive",
+    "!buyer psychology"
+   ],
+   "examples": [
+    "Why doesn't my website convert?",
+    "I get visitors but nobody buys",
+    "Can you review my landing page?",
+    "Too many people leave my signup form",
+    "Make my sales copy more persuasive",
+    "Rewrite my headline",
+    "Use buyer psychology on my offer"
+   ],
+   "needs": [
+    "website",
+    "product",
+    "audience",
+    "offer"
+   ]
+  },
+  {
+   "name": "offer",
+   "does": "Researches competitors: who they are, what each offers and charges, with every price checked against its page.",
+   "phrases": [
+    "competitor",
+    "competition",
+    "competing",
+    "who else sells",
+    "what others charge",
+    "what do others charge",
+    "market research",
+    "compare my prices",
+    "compare me"
+   ],
+   "examples": [
+    "Research my competitors",
+    "What do my competitors charge?",
+    "Who else sells what I sell?"
+   ],
+   "needs": [
+    "website",
+    "product",
+    "audience"
+   ]
+  },
+  {
+   "name": "offer-price",
+   "does": "Shows where the price sits against competitors' published prices and what each sale leaves, then the price moves the evidence supports.",
+   "phrases": [
+    "what to charge",
+    "what should i charge",
+    "how much should i charge",
+    "too cheap",
+    "too expensive",
+    "raise my price",
+    "raise prices",
+    "my price",
+    "my pricing",
+    "pricing",
+    "charging enough",
+    "underpric",
+    "overpric"
+   ],
+   "examples": [
+    "What should I charge?",
+    "Am I too cheap?",
+    "Should I raise my prices?"
+   ],
+   "needs": [
+    "product",
+    "offer"
+   ]
+  },
+  {
+   "name": "offer-build",
+   "does": "Rebuilds the offer so it is easier to say yes to, scores it against competitors, and tests old and new on simulated buyers.",
+   "phrases": [
+    "better offer",
+    "offer better",
+    "my offer",
+    "irresistible",
+    "can't refuse",
+    "cant refuse",
+    "one-line pitch",
+    "one line pitch",
+    "pitch",
+    "offer page",
+    "guarantee",
+    "bonus"
+   ],
+   "examples": [
+    "Make my offer better",
+    "Make an offer people can't refuse",
+    "Write me a one-line pitch"
+   ],
+   "needs": [
+    "product",
+    "audience",
+    "offer"
+   ]
+  },
+  {
+   "name": "marketing-plan",
+   "does": "Builds a marketing plan for a business that already runs: where customers come from now, where the funnel leaks, which channels to push, a 90-day plan that fits the budget and hours, and the forecast.",
+   "phrases": [
+    "marketing plan",
+    "plan",
+    "more traffic",
+    "traffic",
+    "more customers",
+    "more clients",
+    "more sales",
+    "more leads",
+    "get customers",
+    "get clients",
+    "grow",
+    "growth",
+    "where to spend",
+    "budget",
+    "channel",
+    "strategy",
+    "go to market",
+    "go-to-market",
+    "this quarter",
+    "next 90 days",
+    "what should i do next",
+    "where do i start",
+    "marketing budget",
+    "spend my",
+    "find me",
+    "find us",
+    "more people"
+   ],
+   "examples": [
+    "I need more traffic to my website",
+    "I need more customers",
+    "Make me a marketing plan",
+    "Where should I spend my marketing budget?",
+    "How do I grow my business?"
+   ],
+   "needs": [
+    "product",
+    "audience",
+    "offer",
+    "channels",
+    "goal"
+   ]
+  },
+  {
+   "name": "marketing-council",
+   "does": "Puts a marketing decision in front of a simulated council of legendary marketers (Hormozi, Godin, Ogilvy and others whose playbooks conflict), each judging alone, then arguing with each other, then a chair's summary of where they disagree and what to do.",
+   "phrases": [
+    "!council",
+    "advisor",
+    "board",
+    "!debate",
+    "!argue",
+    "!hormozi",
+    "!godin",
+    "!ogilvy",
+    "!dunford",
+    "!sutherland",
+    "!byron sharp",
+    "!vaynerchuk",
+    "what would",
+    "second opinion",
+    "pressure-test",
+    "pressure test",
+    "which is better",
+    "decide",
+    "decision",
+    "should i focus",
+    "should i go",
+    "should i pick",
+    "or should i",
+    "which should"
+   ],
+   "examples": [
+    "What would Hormozi say about my offer?",
+    "Get the council to debate my strategy",
+    "Should I focus on Instagram or SEO?",
+    "Have legendary marketers argue about my business",
+    "Have Hormozi, Godin and Ogilvy argue about my business: should I spend the next three months turning my Instagram audience into consulting calls, or growing my email list with free guides?"
+   ],
+   "needs": [
+    "product",
+    "audience",
+    "offer",
+    "positioning",
+    "goal"
+   ]
+  },
+  {
+   "name": "ai-answer",
+   "does": "Finds out whether ChatGPT, Google's AI answers, Perplexity and Claude name the business when customers ask, why not, and drafts the fixes.",
+   "phrases": [
+    "!chatgpt",
+    "!perplexity",
+    "!ai overview",
+    "ai answer",
+    "ai mode",
+    "show up in ai",
+    "ai search",
+    "geo",
+    "aeo",
+    "llm",
+    "recommended by ai",
+    "google's ai",
+    "google ai",
+    "seo",
+    "search engine",
+    "rank on google",
+    "show up on google",
+    "found on google"
+   ],
+   "examples": [
+    "Why does ChatGPT recommend my competitor?",
+    "How do I show up in Google's AI Overviews?",
+    "Does AI search mention my business?"
+   ],
+   "needs": [
+    "website",
+    "product",
+    "audience"
+   ]
+  },
+  {
+   "name": "lead-magnets",
+   "does": "Plans or improves a free guide given for an email: what to give, the one problem it solves, the opt-in page and its form, how it leads to the paid offer, and the numbers to watch.",
+   "phrases": [
+    "lead magnet",
+    "freebie",
+    "free guide",
+    "free download",
+    "free checklist",
+    "free template",
+    "opt-in",
+    "opt in",
+    "optin",
+    "grow my email list",
+    "grow my list",
+    "email list",
+    "get emails",
+    "collect emails",
+    "give away"
+   ],
+   "examples": [
+    "What free guide should I give away for emails?",
+    "Help me grow my email list",
+    "My lead magnet isn't getting signups"
+   ],
+   "needs": [
+    "product",
+    "audience",
+    "problem",
+    "offer"
+   ]
+  },
+  {
+   "name": "emails",
+   "does": "Writes welcome and follow-up email sequences, one job per email, checked for one call to action, subject length, timing and invented numbers, ready to paste into the email tool.",
+   "phrases": [
+    "!email sequence",
+    "!welcome email",
+    "!welcome sequence",
+    "!follow-up email",
+    "!follow up email",
+    "nurture",
+    "drip",
+    "autoresponder",
+    "!onboarding email",
+    "emails",
+    "newsletter",
+    "what to send",
+    "email my list",
+    "email my subscribers",
+    "new subscribers",
+    "subscribers",
+    "send people who"
+   ],
+   "examples": [
+    "Write my welcome email sequence",
+    "What should I send new subscribers?",
+    "Write follow-up emails after someone downloads my guide",
+    "Write the welcome email sequence for people who download one of my free guides."
+   ],
+   "needs": [
+    "product",
+    "audience",
+    "offer",
+    "voice"
+   ]
+  }
+ ],
+ "linked": [
+  {
+   "name": "IG Skills",
+   "does": "Instagram content: research Reels that performed, write Reels, captions, profile, comments. A separate install, not part of this bundle.",
+   "url": "https://github.com/psabbagh/ig-skills",
+   "phrases": [
+    "instagram",
+    "reel",
+    "reels",
+    "caption",
+    "ig ",
+    "insta"
+   ]
+  }
+ ]
+}

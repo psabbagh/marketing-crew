@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Answer"
+  short_description: "See if AI answers name your business, and fix it"
+  default_prompt: "Use $ai-answer to check whether AI answers name my business. My website is <url>."
+
+policy:
+  allow_implicit_invocation: false

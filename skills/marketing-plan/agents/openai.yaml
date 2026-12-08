@@ -1,0 +1,7 @@
+interface:
+  display_name: "Marketing Plan"
+  short_description: "A 90-day marketing plan from your own numbers"
+  default_prompt: "Use $marketing-plan to build a marketing plan for my business."
+
+policy:
+  allow_implicit_invocation: false

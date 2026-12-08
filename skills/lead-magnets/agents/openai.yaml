@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lead Magnets"
+  short_description: "Plan or improve a free guide given for an email"
+  default_prompt: "Use $lead-magnets to plan a free guide that grows my email list."
